@@ -10,6 +10,7 @@ Currently interested in work at the intersection of software and
 sustainability.
 
 **What you'll find here**
+
 Personal projects, small tools, and the occasional experiment. Mostly Go
 and Python for standalone utilities and (micro)services, and PHP/Laravel for
 larger systems.
