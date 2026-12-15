@@ -1,8 +1,8 @@
 ## Hi there, I'm Tijs
 
-Senior software engineer based in Berlin. I build backend systems, APIs,
+Senior software & platform engineer based in Berlin. I build backend systems, APIs,
 data platforms, and cloud infrastructure — picking the right tool for the
-job across PHP, Java, Go, and Python.
+job across PHP, Go, and Python.
 
 Ten years of production experience, mostly working with companies across
 Europe and Asia on systems where reliability and maintainability actually matter.
@@ -11,7 +11,7 @@ sustainability.
 
 **What you'll find here**
 Personal projects, small tools, and the occasional experiment. Mostly Go
-and Python for standalone utilities, PHP/Laravel and Java/Spring Boot for
+and Python for standalone utilities and (micro)services, and PHP/Laravel for
 larger systems.
 
 **Currently working on**
